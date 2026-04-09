@@ -183,10 +183,11 @@ Step 2.4 — Build Docker Images
 
 From project root:
 
+```bash
 docker build -t vote-app ./vote
 docker build -t worker-app ./worker
 docker build -t result-app ./result
-
+```
 Verify:
 
 docker images
@@ -206,8 +207,10 @@ with your real AWS Account ID.
 
 Run:
 
+```bash
 docker tag vote-app:latest \
 <ACCOUNT-ID>.dkr.ecr.ap-south-1.amazonaws.com/vote-app:latest
+```
 
 Then:
 
